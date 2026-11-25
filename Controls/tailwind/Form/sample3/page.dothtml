@@ -36,6 +36,7 @@
     <FooterTemplate>
         <t:Button Text="Submit"
                   Type="Primary"
+                  IsSubmitButton="true"
                   Click="{command: Submit()}"
                   Validation.Target="{value: _root}" />
     </FooterTemplate>
