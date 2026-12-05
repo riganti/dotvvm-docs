@@ -1,5 +1,11 @@
 # Release notes
 
+## 5.0.2
+
+### Bug fixes
+
+* `Tooltip` didn't show correctly when used multiple times on the same page
+
 ## 5.0.1
 
 ### Bug fixes
