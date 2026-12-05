@@ -1,0 +1,1 @@
+Looks up a selected value in a collection and displays the matching item's text without offering an editor. Business Pack uses this control to display read-only cells in its combo box and drop-down list grid columns.

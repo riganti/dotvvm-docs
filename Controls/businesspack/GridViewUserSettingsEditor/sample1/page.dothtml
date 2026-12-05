@@ -1,0 +1,10 @@
+<bp:GridView DataSource="{value: Stock}" UserSettings="{value: Settings}"
+             AllowReorderColumns="true">
+    <Columns>
+        <bp:GridViewTextColumn ColumnName="Item" HeaderText="Item" Value="{value: Item}" />
+        <bp:GridViewTextColumn ColumnName="Bin" HeaderText="Storage bin" Value="{value: Bin}" />
+    </Columns>
+</bp:GridView>
+
+<h4>Visible columns</h4>
+<bp:GridViewUserSettingsEditor UserSettings="{value: Settings}" />

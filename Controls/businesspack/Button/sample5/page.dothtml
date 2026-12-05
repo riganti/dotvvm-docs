@@ -1,0 +1,6 @@
+<bp:Button Text="Request a ticket" Click="{command: RequestTicket()}">
+    <PostBack.Handlers>
+        <bp:PostbackAnimationPostBackHandler StateDuration="2" />
+    </PostBack.Handlers>
+</bp:Button>
+<p>Tickets requested: {{value: Tickets}}</p>

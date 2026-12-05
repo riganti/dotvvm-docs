@@ -1,0 +1,3 @@
+<p>Description (click to edit):</p>
+<bp:EditableLiteral Text="{value: Description}" />
+<p>Line item: {{value: Description}}</p>

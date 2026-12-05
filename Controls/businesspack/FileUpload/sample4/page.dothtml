@@ -2,13 +2,10 @@
     <DropTemplate>
         Drop files here!
     </DropTemplate>
-    <!-- build a custom UI here -->
+    <bp:SelectFilesButton Text="Choose files" />
     <dot:Repeater DataSource="{value: Upload.Files}">
         <div>
             {{value: FileName}}
         </div>
     </dot:Repeater>
-    <div>
-        <bp:Button Text="Upload" Type="Primary" Click="{command: UploadFiles()}"/>
-    </div>
 </bp:FileUpload>

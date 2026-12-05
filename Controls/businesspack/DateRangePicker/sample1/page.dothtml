@@ -1,0 +1,11 @@
+<bp:DateRangePicker SelectedStartDate="{value: Departure}" SelectedEndDate="{value: ReturnDate}"
+                    StartDatePlaceholder="Departure" EndDatePlaceholder="Return"
+                    MinDate="{value: Today}" MaxDate="{value: LastBookingDate}" AllowUnselect="true"
+                    FormatString="dd MMM yyyy" Changed="{command: Changes = Changes + 1}" />
+
+<bp:DateRangePicker ShowInline="true" FirstDayOfWeek="Monday" WeekNumberMode="FirstFourDayWeek"
+                    MinDate="{value: Today}" MaxDate="{value: LastBookingDate}"
+                    SelectedStartDate="{value: Departure}" SelectedEndDate="{value: ReturnDate}"
+                    Changed="{command: Changes = Changes + 1}" />
+
+<p>Changes: {{value: Changes}}</p>

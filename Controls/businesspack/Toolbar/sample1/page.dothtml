@@ -1,0 +1,17 @@
+<bp:Toolbar>
+    <review:ToolbarGroup>
+        <tb:ButtonItem Text="Approve" Click="{command: ApprovedTitle = Title}" />
+        <tb:ToggleButtonItem Text="Priority" Checked="{value: Priority}" />
+        <tb:DropDownListItem DataSource="{value: Sections}" SelectedValue="{value: Section}" AllowUnselect="false" />
+    </review:ToolbarGroup>
+    <review:ToolbarGroup AlignToRight="true">
+        <tb:DropDownButtonItem Text="Rename draft">
+            <PopupTemplate>
+                <label>Draft title: <bp:TextBox Text="{value: Title}" /></label>
+            </PopupTemplate>
+        </tb:DropDownButtonItem>
+    </review:ToolbarGroup>
+</bp:Toolbar>
+
+<p>{{value: Section}}: {{value: Title}} <strong Visible="{value: Priority}">(priority)</strong></p>
+<p>Last approved: {{value: ApprovedTitle}}</p>

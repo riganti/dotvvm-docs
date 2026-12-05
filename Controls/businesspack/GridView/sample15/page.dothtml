@@ -1,0 +1,16 @@
+<bp:GridView DataSource="{value: Lines}" InlineEditMode="SingleRow">
+    <Columns>
+        <bp:GridViewAutoCompleteColumn HeaderText="Product" Value="{value: Product}" DataSource="{value: Products}" />
+        <bp:GridViewDropDownListColumn HeaderText="Shipping" Value="{value: Shipping}" DataSource="{value: Methods}" />
+        <bp:GridViewMaskedTextColumn HeaderText="Bin" Value="{value: Bin}" Mask="0000" />
+        <bp:GridViewNumericColumn HeaderText="Quantity" Value="{value: Quantity}" MinValue="1" MaxValue="20" Step="1" />
+        <bp:GridViewTemplateColumn>
+            <ContentTemplate>
+                <bp:Button Text="Edit" Click="{command: _parent.Lines.RowEditOptions.EditRowId = Id}" />
+            </ContentTemplate>
+            <EditTemplate>
+                <bp:Button Text="Done" Click="{command: _parent.Lines.RowEditOptions.EditRowId = null}" />
+            </EditTemplate>
+        </bp:GridViewTemplateColumn>
+    </Columns>
+</bp:GridView>

@@ -1,0 +1,6 @@
+<dot:CheckBox Checked="{value: Editing}" Text="Allow editing" />
+<bp:RichTextBox Html="{value: Announcement}" Enabled="{value: Editing}"
+                Changed="{command: Changes = Changes + 1}" />
+
+<p>Changes: {{value: Changes}}</p>
+<pre>{{value: Announcement}}</pre>

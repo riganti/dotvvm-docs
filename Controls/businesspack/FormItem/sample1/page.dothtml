@@ -1,0 +1,7 @@
+<bp:FormItem LabelText="Display name" HintText="This name appears on your profile."
+             ValidatorPosition="After" ShowValidationIcon="true">
+    <ValidationIcon><bp:Icon Icon="Danger" /></ValidationIcon>
+    <bp:TextBox Text="{value: Name}" />
+</bp:FormItem>
+<bp:Button Text="Save" Click="{command: SavedName = Name}" />
+<p Visible="{value: SavedName != null}">Saved display name: {{value: SavedName}}</p>

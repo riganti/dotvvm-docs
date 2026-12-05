@@ -1,0 +1,1 @@
+<bp:Text>Order number: <strong>{{value: OrderNumber}}</strong></bp:Text>
