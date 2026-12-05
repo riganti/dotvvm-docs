@@ -1,0 +1,8 @@
+<bp:FormItem AutoGenerateValidator="false">
+    <LabelTemplate><strong>Site address</strong></LabelTemplate>
+    <HintTemplate>Choose a subdomain such as <code>team</code>.</HintTemplate>
+    <BeforeControlTemplate>https://</BeforeControlTemplate>
+    <Control><bp:TextBox Text="{value: Subdomain}" /></Control>
+    <AfterControlTemplate>.example.org</AfterControlTemplate>
+</bp:FormItem>
+<p>Address: https://{{value: Subdomain}}.example.org</p>

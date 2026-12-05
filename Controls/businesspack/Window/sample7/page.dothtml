@@ -1,5 +1,11 @@
 <bp:Window IsDisplayed="{value: IsWindowDisplayed}"
            WindowState="{value: State}">
+    <HeaderTemplate>
+        <span>Preview</span>
+        <bp:MaximizeDialogButton Text="Maximize" />
+        <bp:RestoreDialogButton Text="Restore" />
+        <bp:CloseDialogButton Text="Close" />
+    </HeaderTemplate>
     <p>Display window content here.</p>
     <p>Current state is: {{value: State}}</p>
 </bp:Window>

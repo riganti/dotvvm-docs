@@ -1,0 +1,3 @@
+<span class="tooltip-trigger">Hover over reference INV-1042</span>
+<bp:Tooltip Text="{value: ReferenceHint}" IsDisplayed="{value: HintVisible}" />
+<p>Tooltip visible: {{value: HintVisible}}</p>

@@ -1,0 +1,6 @@
+<label>Reference: <bp:TextBox Text="{value: Reference}" /></label>
+<bp:CopyButton Text="Copy reference" ValueToCopy="{value: Reference}"
+               Enabled="{value: !string.IsNullOrEmpty(Reference)}"
+               Click="{staticCommand: Copies = Copies + 1}" />
+<p>Successful copies: {{value: Copies}}</p>
+<label>Paste here: <input type="text" /></label>

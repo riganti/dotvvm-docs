@@ -1,0 +1,13 @@
+<bp:RichTextBox Html="{value: Instructions}">
+    <Toolbar>
+        <rtb:CommandGroup>
+            <rtb:BoldCommand ButtonText="Bold" />
+            <rtb:ItalicCommand />
+            <rtb:BulletedListCommand />
+            <rtb:HyperlinkCommand UriEditorLabel="Reference URL" SaveButtonText="Apply" />
+        </rtb:CommandGroup>
+        <rtb:CommandGroup AlignToRight="true">
+            <rtb:ClearFormattingCommand ButtonText="Clear formatting" />
+        </rtb:CommandGroup>
+    </Toolbar>
+</bp:RichTextBox>

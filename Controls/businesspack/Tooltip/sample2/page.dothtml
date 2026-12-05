@@ -1,0 +1,4 @@
+<label class="tooltip-trigger">Invoice reference: <input type="text" /></label>
+<bp:Tooltip>
+    <Template>Start with <strong>INV-</strong>, for example <code>INV-1042</code>.</Template>
+</bp:Tooltip>

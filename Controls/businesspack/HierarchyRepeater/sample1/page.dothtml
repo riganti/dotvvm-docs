@@ -1,0 +1,8 @@
+<bp:HierarchyRepeater DataSource="{value: Folders}" ItemChildrenBinding="{value: Children}"
+                      LevelTagName="ul" ItemTagName="li">
+    <ItemTemplate>{{value: Name}}</ItemTemplate>
+    <EmptyDataTemplate>No folders to display.</EmptyDataTemplate>
+</bp:HierarchyRepeater>
+
+<bp:Button Text="Clear folders" Click="{command: Clear()}" />
+<bp:Button Text="Restore folders" Click="{command: Restore()}" />

@@ -1,0 +1,18 @@
+<bp:DropDownButton Text="Text options" IsExpanded="{value: Expanded}">
+    <ToggleIcon><bp:Icon Icon="Plus" /></ToggleIcon>
+    <PopupTemplate>
+        <bp:CheckBox Text="Bold" Checked="{value: Bold}" />
+        <bp:Button Text="Done" Click="{staticCommand: Expanded = false}" />
+    </PopupTemplate>
+</bp:DropDownButton>
+
+<bp:CheckBox Text="Enable color options" Checked="{value: ColorsEnabled}" />
+<bp:DropDownButton Enabled="{value: ColorsEnabled}">
+    <ContentTemplate><bp:Icon Icon="Pallete" /> Color options</ContentTemplate>
+    <PopupTemplate>
+        <bp:CheckBox Text="Highlight" Checked="{value: Highlight}" />
+    </PopupTemplate>
+</bp:DropDownButton>
+
+<p Style-font-weight="{value: Bold ? 'bold' : 'normal'}"
+   Style-background-color="{value: Highlight ? 'gold' : 'transparent'}">Preview text</p>

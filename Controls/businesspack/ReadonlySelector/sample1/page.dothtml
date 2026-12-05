@@ -1,0 +1,7 @@
+<dot:RequiredResource Name="dotvvm.businesspack.GridView" />
+<bp:DropDownList DataSource="{value: Warehouses}" SelectedValue="{value: WarehouseId}"
+                 ItemValueBinding="{value: Id}" ItemTextBinding="{value: Name}" />
+
+<p>Ship from:</p>
+<bp:ReadonlySelector DataSource="{value: Warehouses}" SelectedValue="{value: WarehouseId}"
+                     ItemValueBinding="{value: Id}" ItemTextBinding="{value: Name}" />

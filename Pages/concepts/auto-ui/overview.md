@@ -24,6 +24,31 @@ options.AddAutoUI();
 ```
 After that, you can use the Auto UI controls in your DotVVM pages.
 
+### Business Pack forms and grids
+
+If your application uses Business Pack, install `DotVVM.BusinessPack.AutoUI` and register its providers when configuring Auto UI:
+
+```csharp
+services.AddBusinessPack();
+services.AddAutoUI(options => options.AddBusinessPackProviders(services));
+```
+
+Use `auto:BpForm` to build a form with Business Pack editors for the properties of the current data context. For example, a `bool` property on `Product` gets a check box, and a numeric property gets a numeric editor.
+
+```dothtml
+<auto:BpForm DataContext="{value: Product}" />
+```
+
+Inside a Business Pack grid, `auto:BpGridViewColumns` generates columns for the row type. To show just one property instead, replace it with `auto:BpGridViewColumn Property="{value: Name}"`.
+
+```dothtml
+<bp:GridView DataSource="{value: Products}">
+    <Columns>
+        <auto:BpGridViewColumns />
+    </Columns>
+</bp:GridView>
+```
+
 ## Model metadata
 
 To provide field labels, display formats and other metadata to the Auto UI, you can use one of the several options:
