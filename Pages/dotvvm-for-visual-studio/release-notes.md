@@ -1,5 +1,21 @@
 # Release notes
 
+## v4.0.604.0
+* Support for new Visual Studio versions
+
+### Compatibility
+* Version for Visual Studio 2019 (16.11.65)
+* Version for Visual Studio 2022 (17.14.47)
+* Version for Visual Studio 2026 (18.13.0 December 2026 Feature Update)
+* Version for Visual Studio 2026 Insiders (12504.191)
+
+### Assets
+Version for Visual Studio 2019: [download link](https://dotvvmstorage.blob.core.windows.net/public/v4.0.604.0/DotVVM.Integration.VisualStudio.VS2019.vsix) </br>
+Version for Visual Studio 2022: [download link](https://dotvvmstorage.blob.core.windows.net/public/v4.0.604.0/DotVVM.Integration.VisualStudio.VS2022.vsix) </br>
+Version for Visual Studio 2026: [download link](https://dotvvmstorage.blob.core.windows.net/public/v4.0.604.0/DotVVM.Integration.VisualStudio.VS2026.vsix) </br>
+Version for Visual Studio 2026 Insiders: [download link](https://dotvvmstorage.blob.core.windows.net/public/v4.0.604.0/DotVVM.Integration.VisualStudio.VS2026-Insider.vsix)
+
+
 ## v4.0.603.0
 * Support for new Visual Studio versions
 
