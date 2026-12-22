@@ -25,6 +25,7 @@
     <FooterTemplate>
         <t:Button Text="Save"
                   Type="Primary"
+                  IsSubmitButton="true"
                   Click="{command: Save()}"
                   Validation.Target="{value: _root}" />
     </FooterTemplate>

@@ -1,0 +1,24 @@
+<t:Form HeaderText="Team" WrapperTagName="div">
+    <ContentTemplate>
+        <t:TextBoxFormField LabelText="Team name" Text="{value: TeamName}" />
+
+        <t:GridView DataSource="{value: Members}">
+            <Columns>
+                <t:GridViewTextColumn HeaderText="Name" ValueBinding="{value: Name}" AllowFiltering="true" Searchable="true" />
+                <t:GridViewTextColumn HeaderText="Role" ValueBinding="{value: Role}" AllowFiltering="true" />
+            </Columns>
+        </t:GridView>
+    </ContentTemplate>
+    <FooterTemplate>
+        <t:Button Text="Save" Type="Primary" Click="{command: Save()}" />
+        {{value: Result}}
+    </FooterTemplate>
+</t:Form>
+
+<section class="form mt-3">
+    <t:Form HeaderText="Notes" RenderWrapperTag="false">
+        <ContentTemplate>
+            <t:TextBoxFormField LabelText="Note" Text="{value: Note}" />
+        </ContentTemplate>
+    </t:Form>
+</section>
