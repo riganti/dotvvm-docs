@@ -1,5 +1,12 @@
 # Release notes
 
+## 5.0.3
+
+### Bug fixes
+
+* `ComboBox`, `DropDownList`, and `MultiSelect` didn't always scroll to the currently selected item when opening the popup; in case of `MultiSelect`, the first of the selected items is now scrolled to when the popup is open.
+* `AutoComplete`, `ComboBox`, and `DropDownList` keyboard behavior unified; Up/Down key now change the selected item to previous or next in the list, while Alt-Down expands the popup
+
 ## 5.0.2
 
 ### Bug fixes
